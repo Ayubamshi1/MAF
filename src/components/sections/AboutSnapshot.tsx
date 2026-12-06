@@ -41,7 +41,7 @@ export default function AboutSnapshot() {
             <div className="col-span-2 flex flex-col gap-4 pt-10 sm:pt-16">
               <Photo image={IMAGES.aboutSecondary} ratio="aspect-square" className="rounded-[1.75rem] shadow-soft" />
               <div className="flex flex-1 flex-col justify-center rounded-[1.75rem] bg-navy p-5 text-white shadow-soft">
-                <p className="font-heading text-3xl font-extrabold text-sky">42</p>
+                <p className="font-heading text-3xl font-extrabold text-sky">46</p>
                 <p className="text-sm text-white/85">communities served across Nigeria</p>
               </div>
             </div>

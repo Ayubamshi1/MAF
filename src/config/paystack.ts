@@ -10,9 +10,9 @@ export const PAYSTACK_SCRIPT_URL = 'https://js.paystack.co/v1/inline.js'
 
 export const DONATION = {
   currency: 'NGN',
-  min: 500,
+  min: 1000,
   max: 50_000_000,
-  presets: [1000, 5000, 10000, 50000, 100000, 500000, 1000000],
+  presets: [5000, 10000, 50000, 100000, 500000, 1000000],
 } as const
 
 export const FUND_OPTIONS = [

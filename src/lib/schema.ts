@@ -20,7 +20,7 @@ export const organizationSchema = (): Json => ({
   image: absUrl('/og-image.png'),
   description: SITE.description,
   slogan: SITE.tagline,
-  founder: { '@type': 'Person', name: 'Margaret Amshi', url: absUrl('/about/founder') },
+  founder: { '@type': 'Person', name: 'Dr. Margaret Amshi', url: absUrl('/about/founder') },
   email: SITE.email,
   telephone: SITE.phones[0].tel,
   address,

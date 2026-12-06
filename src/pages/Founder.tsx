@@ -19,9 +19,9 @@ import { personSchema } from '@/lib/schema'
 export default function Founder() {
   return (
     <>
-      <Seo title="Our founder, Margaret Amshi" description="Meet Margaret Amshi, founder of Margaret Amshi Foundation: her story, vision, achievements and the work she leads across Nigeria." image={IMAGES.founderPortrait.src} />
+      <Seo title="Our founder, Dr. Margaret Amshi" description="Meet Dr. Margaret Gituwa Amshi, founder of Margaret Amshi Foundation: her story, vision, achievements and the work she leads across Nigeria." image={IMAGES.founderPortrait.src} />
       <JsonLd data={personSchema(IMAGES.founderPortrait.src)} />
-      <PageHero image={IMAGES.founderHero} title={FOUNDER.name} description={`${FOUNDER.role} of Margaret Amshi Foundation`} />
+      <PageHero image={IMAGES.founderHero} title={FOUNDER.name} description={`${FOUNDER.role} of Dr. Margaret Amshi Foundation`} />
 
       {/* Introduction */}
       <section className="section">

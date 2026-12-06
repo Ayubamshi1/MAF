@@ -4,11 +4,11 @@
  * Photos are set in src/content/images.ts (founderHero, founderPortrait, founderSecondary, founderGallery).
  */
 export const FOUNDER = {
-  name: 'Margaret Amshi',
+  name: 'Dr. Margaret Amshi',
   role: 'Founder',
   tagline: 'A lifetime of service, and a belief that generosity should outlive us.',
   intro: [
-    'Margaret Amshi is the founder of Margaret Amshi Foundation. She built the foundation on a simple conviction: that every person, in every community across Nigeria, deserves a real chance to learn, earn and thrive.',
+    'Dr.Margaret Gituwa Amshi is the founder of Margaret Amshi Foundation. She built the foundation on a simple conviction: that every person, in every community across Nigeria, deserves a real chance to learn, earn and thrive.',
     'Her work has always begun with listening. Whether she is sitting with market women, visiting a school or speaking with community leaders, she asks what people need, and then brings the right partners together to help.',
     'Under her leadership the foundation has grown into a nationwide organization that funds education, supports women and young people, cares for older people and vulnerable children, and responds when disaster strikes.',
   ],
