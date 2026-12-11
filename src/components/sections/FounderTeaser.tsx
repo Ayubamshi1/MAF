@@ -15,7 +15,7 @@ export default function FounderTeaser() {
           <Photo image={IMAGES.founderPortrait} ratio="aspect-[4/5]" className="mx-auto max-w-sm rounded-[2.5rem] shadow-lift" />
         </Reveal>
         <Reveal delay={0.1}>
-          <SectionHeading eyebrow="Our founder" title={FOUNDER.name} description={FOUNDER.intro[0]} />
+          <SectionHeading eyebrow="founder" title={FOUNDER.name} description={FOUNDER.intro[0]} />
           <figure className="relative mt-8 rounded-3xl bg-white p-7 shadow-soft ring-1 ring-navy/5">
             <Quote aria-hidden className="absolute right-5 top-5 h-10 w-10 text-ocean/15" />
             <blockquote className="font-heading text-xl font-bold leading-snug text-navy sm:text-2xl">“{FOUNDER.quote}”</blockquote>

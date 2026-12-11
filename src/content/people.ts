@@ -76,3 +76,10 @@ export const PEOPLE_GROUPS: Record<PeopleGroup, { title: string; to: string; int
 }
 
 export const peopleIn = (group: PeopleGroup) => PEOPLE.filter((x) => x.group === group)
+
+/**
+ * Only the people listed here show their name, role, bio and photo.
+ * Everyone else appears as an empty box. To publish someone later, add their slug here.
+ * A slug is the name in lowercase with dashes, for example 'noro-dams'.
+ */
+export const PUBLISHED_SLUGS: string[] = ['dr-margaret-amshi']

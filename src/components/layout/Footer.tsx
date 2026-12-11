@@ -11,7 +11,7 @@ const COLUMNS = [
   {
     title: 'The foundation',
     links: [
-      ['About Us', '/about'], ['Our Founder', '/about/founder'], ['Mission and Vision', '/about/mission-vision'], ['Our Values', '/about/values'],
+      ['About Us', '/about'], ['Founder', '/about/founder'], ['Mission and Vision', '/about/mission-vision'], ['Our Values', '/about/values'],
       ['Leadership', '/about/leadership'], ['Board', '/about/board'], ['Team', '/about/team'], ['Volunteers', '/about/volunteers'],
     ],
   },

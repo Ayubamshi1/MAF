@@ -34,7 +34,7 @@ export const NAV: NavItem[] = [
       {
         title: 'Our people',
         links: [
-          l('Our Founder', '/about/founder', 'HeartHandshake', 'The story and vision of Margaret Amshi.'),
+          l('Founder', '/about/founder', 'HeartHandshake', 'The story and vision of Margaret Amshi.'),
           l('Leadership', '/about/leadership', 'UserRound', 'The leaders who set our direction.'),
           l('Board', '/about/board', 'Scale', 'Trustees who oversee governance.'),
           l('Team', '/about/team', 'Users', 'The people who deliver our programs.'),
