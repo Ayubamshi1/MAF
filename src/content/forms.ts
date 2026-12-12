@@ -92,7 +92,7 @@ export const FORMS: Record<string, FormDef> = {
       f('occupation', 'Occupation', 'text', { required: true, maxLength: 80 }),
       f('location', 'Location', 'select', { required: true, options: LOCATIONS }),
       f('membershipType', 'Membership type', 'select', { required: true, options: ['Individual', 'Group or association'] }),
-      f('plan', 'Preferred contribution plan', 'select', { required: true, options: ['Weekly', 'Monthly', 'Quarterly', 'I need guidance'] }),
+      f('plan', 'How would you like to contribute?', 'select', { required: true, options: ['Daily', 'Weekly', 'Monthly', 'Any day, any amount'] }),
       message('Anything else we should know?'),
     ],
   },

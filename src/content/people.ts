@@ -19,7 +19,7 @@ const p = (group: PeopleGroup, name: string, role: string, bio: string): Person 
  */
 export const PEOPLE: Person[] = [
   // Leadership
-  p('leadership', 'Dr. Margaret Amshi', 'Executive Director', 'Leads the foundation’s strategy and partnerships with more than twenty years in public health and community development.'),
+  p('leadership', 'Dr. Margaret Amshi', 'Executive Director', 'Founder and Executive Director. Leads the foundation’s vision, strategy and partnerships across Nigeria'),
   p('leadership', 'Noro Dams', 'Director of Programs', 'Oversees program design and delivery, with a background in education policy and youth development.'),
   p('leadership', 'Fatima Bello', 'Director of Finance and Operations', 'Responsible for financial controls, reporting and day-to-day operations. A chartered accountant by training.'),
   p('leadership', 'Samuel Ekechuku', 'Director of Partnerships and Fundraising', 'Builds relationships with donors, corporate partners and local leaders to widen the foundation’s reach.'),

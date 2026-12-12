@@ -137,15 +137,15 @@ export const IMAGES = {
   founderSecondary: photo('founder-speaking.webp', 'Dr Margaret Amshi speaking with young people', 'center'),
   /** Gallery on the Founder page (about 1200x900 each). Edit the caption and category of every photo. */
   founderGallery: [
-    { ...photo('founder-gallery-1.webp', 'Dr Margaret Amshi greeting residents on a community visit'), caption: 'Meeting residents during a community visit', category: 'Community visits' },
-    { ...photo('founder-gallery-2.webp', 'Dr Margaret Amshi with students at a partner school'), caption: 'With students at a partner school', category: 'Programs' },
-    { ...photo('founder-gallery-3.webp', 'Dr Margaret Amshi speaking on stage at a conference'), caption: 'Speaking at a philanthropy forum', category: 'Speaking and events' },
-    { ...photo('founder-gallery-4.webp', 'Dr Margaret Amshi with women entrepreneurs at a market day'), caption: 'With women entrepreneurs at a market day', category: 'Programs' },
-    { ...photo('founder-gallery-5.webp', 'Dr Margaret Amshi presenting a scholarship award'), caption: 'Presenting a scholarship award', category: 'Speaking and events' },
-    { ...photo('founder-gallery-6.webp', 'Dr Margaret Amshi visiting an older resident at home'), caption: 'Visiting an older resident', category: 'Community visits' },
-    { ...photo('founder-gallery-7.webp', 'Dr Margaret Amshi with volunteers at an outreach'), caption: 'Thanking volunteers after an outreach', category: 'Community visits' },
-    { ...photo('founder-gallery-8.webp', 'Dr Margaret Amshi at a signing with partners'), caption: 'Signing a partnership agreement', category: 'Speaking and events' },
-    { ...photo('founder-gallery-9.webp', 'Dr Margaret Amshi inspecting relief supplies after flooding'), caption: 'Reviewing emergency relief supplies', category: 'Programs' },
+    { ...photo('founder-gallery-1.webp', 'Dr Margaret Amshi greeting residents on a community visit'), caption: '...', category: 'Community visits' },
+    { ...photo('founder-gallery-2.webp', 'Dr Margaret Amshi with students at a partner school'), caption: '...', category: 'Programs' },
+    { ...photo('founder-gallery-3.webp', 'Dr Margaret Amshi speaking on stage at a conference'), caption: '...', category: 'Speaking and events' },
+    { ...photo('founder-gallery-4.webp', 'Dr Margaret Amshi with women entrepreneurs at a market day'), caption: '...', category: 'Programs' },
+    { ...photo('founder-gallery-5.webp', 'Dr Margaret Amshi presenting a scholarship award'), caption: '...', category: 'Speaking and events' },
+    { ...photo('founder-gallery-6.webp', 'Dr Margaret Amshi visiting an older resident at home'), caption: '...', category: 'Community visits' },
+    { ...photo('founder-gallery-7.webp', 'Dr Margaret Amshi with volunteers at an outreach'), caption: '...', category: 'Community visits' },
+    { ...photo('founder-gallery-8.webp', 'Dr Margaret Amshi at a signing with partners'), caption: '...', category: 'Speaking and events' },
+    { ...photo('founder-gallery-9.webp', 'Dr Margaret Amshi inspecting relief supplies after flooding'), caption: '...', category: 'Programs' },
   ] as GalleryItem[],
 
   // ---- About pages ----

@@ -63,7 +63,7 @@ export const NAV: NavItem[] = [
         title: 'Empowerment and care',
         links: [
           l('Youth Empowerment', '/programs/youth-empowerment', 'Rocket', 'Skills and pathways for young people.'),
-          l("Women's Empowerment", '/programs/womens-empowerment', 'Flower2', 'Business support and leadership.'),
+          l("Women's Empowerment", '/programs/womens-empowerment', 'Flower2', 'Training, funding and market links.'),
           l('Support for the Elderly', '/programs/support-for-the-elderly', 'Heart', 'Care and assistance for older people.'),
           l('Support for Vulnerable Children', '/programs/support-for-vulnerable-children', 'Baby', 'Protection and essentials for children.'),
           l('Humanitarian Emergencies', '/programs/humanitarian-emergencies', 'LifeBuoy', 'Rapid response when crisis strikes.'),
